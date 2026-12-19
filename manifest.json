@@ -1,0 +1,11 @@
+{
+  "name": "مكتبة العدي - المحاسبة والمبيعات",
+  "short_name": "مكتبة العدي",
+  "description": "تطبيق إدارة المبيعات والمصاريف والديون لمكتبة العدي",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0d6efd",
+  "lang": "ar",
+  "dir": "rtl"
+}
